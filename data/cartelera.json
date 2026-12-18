@@ -1,0 +1,392 @@
+{
+  "updated_at": "2026-12-18T20:00:26+00:00",
+  "movies": [
+    {
+      "id": "lumiton:/evento/los-vencedores",
+      "cinema": "Lumiton - Cine York",
+      "title": "LOS VENCEDORES",
+      "image": "https://lumiton.ar/wp-content/uploads/2026/11/Los-vencedores-e1795027539764-450x250.jpg",
+      "source_url": "https://lumiton.ar/evento/los-vencedores/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2026-12-18T18:00:00-03:00",
+          "label": "2026-12-18 18:00",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "malba:/evento/annemarie",
+      "cinema": "MALBA Cine",
+      "title": "Annemarie",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-09-28-173000-007-ru342lyph1my4efxerqvidvsrv5u31o2g83sloe4v4.avif",
+      "source_url": "https://malba.org.ar/evento/annemarie/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2026-12-18T19:00:00-03:00",
+          "label": "Viernes 11 y 18 de diciembre a las 19:00",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "lumiton:/evento/leo-16",
+      "cinema": "Lumiton - Cine York",
+      "title": "LEO 16",
+      "image": "https://lumiton.ar/wp-content/uploads/2026/11/Leo-16-e1795027995647-450x250.jpg",
+      "source_url": "https://lumiton.ar/evento/leo-16/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2026-12-18T20:30:00-03:00",
+          "label": "2026-12-18 20:30",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "lumiton:/evento/modelo-73",
+      "cinema": "Lumiton - Cine York",
+      "title": "MODELO 73",
+      "image": "https://lumiton.ar/wp-content/uploads/2026/11/1_USARESTA_Copia-de-Modelo.73_foto1-Rodrigo-Moscoso-e1795028173131-450x250.jpg",
+      "source_url": "https://lumiton.ar/evento/modelo-73/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2026-12-18T20:30:00-03:00",
+          "label": "2026-12-18 20:30",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "malba:/evento/machado",
+      "cinema": "MALBA Cine",
+      "title": "Machado",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/machado-img-ru663lupbnxywkvfyxlqqub2hjwulujv1c84mjdsf4.jpg",
+      "source_url": "https://malba.org.ar/evento/machado/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2026-12-18T20:30:00-03:00",
+          "label": "Viernes 11 y 18 de diciembre a las 20:30",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "lumiton:/evento/pin-de-fartie",
+      "cinema": "Lumiton - Cine York",
+      "title": "PIN DE FARTIE",
+      "image": "https://lumiton.ar/wp-content/uploads/2026/11/1_USARESTA_Copia-de-Still-Photo-1-PIN-DE-FARTIE-Fernanda-Gimenez-Serur-scaled-e1795028355190-450x250.jpg",
+      "source_url": "https://lumiton.ar/evento/pin-de-fartie/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2026-12-19T18:00:00-03:00",
+          "label": "2026-12-19 18:00",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "malba:/evento/el-tren-fluvial",
+      "cinema": "MALBA Cine",
+      "title": "El tren fluvial",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-10-01-142520-002-ru840ukxu7uwymfs1iwuo4hcyaqt94tvgj6t451j4w.avif",
+      "source_url": "https://malba.org.ar/evento/el-tren-fluvial/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2026-12-19T20:00:00-03:00",
+          "label": "Sábados 12, 19 y 26 de diciembre a las 20:00",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        },
+        {
+          "start_at": "2026-12-26T20:00:00-03:00",
+          "label": "Sábados 12, 19 y 26 de diciembre a las 20:00",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "lumiton:/evento/el-tren-fluvial",
+      "cinema": "Lumiton - Cine York",
+      "title": "EL TREN FLUVIAL",
+      "image": "https://lumiton.ar/wp-content/uploads/2026/11/Copia-de-Eltrenfluvial_Foto-2-Dante-Calissano-e1795028618736-450x250.jpg",
+      "source_url": "https://lumiton.ar/evento/el-tren-fluvial/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2026-12-19T20:30:00-03:00",
+          "label": "2026-12-19 20:30",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "lumiton:/evento/toy-story-5",
+      "cinema": "Lumiton - Centro Cultural Munro",
+      "title": "TOY STORY 5",
+      "image": "https://lumiton.ar/wp-content/uploads/2026/11/Toy-Story-5-450x250.jpg",
+      "source_url": "https://lumiton.ar/evento/toy-story-5/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2026-12-20T16:30:00-03:00",
+          "label": "2026-12-20 16:30",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "lumiton:/evento/cuando-harry-conocio-a-sally-2",
+      "cinema": "Lumiton - Cine York",
+      "title": "CUANDO HARRY CONOCIÓ A SALLY",
+      "image": "https://lumiton.ar/wp-content/uploads/2026/11/Cuando-Harry-conicio-a-Sally-scaled-e1794844437150-450x250.jpg",
+      "source_url": "https://lumiton.ar/evento/cuando-harry-conocio-a-sally-2/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2026-12-20T18:00:00-03:00",
+          "label": "2026-12-20 18:00",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "lumiton:/evento/godzilla-minus-zero",
+      "cinema": "Lumiton - Centro Cultural Munro",
+      "title": "GODZILLA MINUS ZERO",
+      "image": "https://lumiton.ar/wp-content/uploads/2026/11/Portada_Apocalipsis-scaled-e1794853323559-450x250.jpg",
+      "source_url": "https://lumiton.ar/evento/godzilla-minus-zero/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2026-12-20T18:30:00-03:00",
+          "label": "2026-12-20 18:30",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "lumiton:/evento/la-sombra",
+      "cinema": "Lumiton - Cine York",
+      "title": "LA SOMBRA",
+      "image": "https://lumiton.ar/wp-content/uploads/2026/11/Copia-de-la-sombra-still-3-Javier-Olivera-e1796046294313-450x250.jpg",
+      "source_url": "https://lumiton.ar/evento/la-sombra/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2026-12-20T20:00:00-03:00",
+          "label": "2026-12-20 20:00",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "centralticket:11504",
+      "cinema": "C.C Cinema paradiso",
+      "title": "Cineclub Farus - Doble Función",
+      "image": "https://us-east-1.linodeobjects.com/centralticket/event-11504-upload-1796165070030-9d83b6cf.jpeg",
+      "source_url": "https://centralticket.net/event/11504",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2026-12-23T20:00:00-03:00",
+          "label": "Mié 23 dic · 20:00",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "malba:/evento/frida-naturaleza-viva",
+      "cinema": "MALBA Cine",
+      "title": "Frida, naturaleza viva",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-09-08-170158-002-rt49k7lu17puptch3kpovgjqt0vl4n2q73s6fx4qhs.avif",
+      "source_url": "https://malba.org.ar/evento/frida-naturaleza-viva/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2027-03-05T20:00:00-03:00",
+          "label": "Viernes 5 de marzo de 2027 a las 20:00",
+          "published_at": "2026-12-18T17:00:26.899045-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "empire:obra102393-el-amor-duerme-en-la-calle",
+      "cinema": "Cine Empire",
+      "title": "El amor duerme en la calle",
+      "image": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/89/000319089.jpg",
+      "source_url": "https://www.alternativateatral.com/obra102393-el-amor-duerme-en-la-calle",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "",
+      "published_at": "2026-12-18T16:43:12.543410-03:00"
+    },
+    {
+      "id": "empire:obra102392-osvaldo",
+      "cinema": "Cine Empire",
+      "title": "Osvaldo",
+      "image": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/71/000318771.jpg",
+      "source_url": "https://www.alternativateatral.com/obra102392-osvaldo",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "",
+      "published_at": "2026-12-18T16:43:12.543410-03:00"
+    },
+    {
+      "id": "empire:obra102391-sangre-de-plomo-que-perforado-esta-mi-valle",
+      "cinema": "Cine Empire",
+      "title": "Sangre de plomo + Que perforado está mi valle",
+      "image": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/92/000319092.jpg",
+      "source_url": "https://www.alternativateatral.com/obra102391-sangre-de-plomo-que-perforado-esta-mi-valle",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "",
+      "published_at": "2026-12-18T16:43:12.543410-03:00"
+    },
+    {
+      "id": "empire:obra102619-sueno-pelvico",
+      "cinema": "Cine Empire",
+      "title": "Sueño pélvico",
+      "image": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/11/000320211.jpg",
+      "source_url": "https://www.alternativateatral.com/obra102619-sueno-pelvico",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "",
+      "published_at": "2026-12-18T16:43:12.543410-03:00"
+    },
+    {
+      "id": "empire:obra102617-una-cancion-para-mi-tierra",
+      "cinema": "Cine Empire",
+      "title": "Una canción para mi tierra",
+      "image": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/38/000319238.jpg",
+      "source_url": "https://www.alternativateatral.com/obra102617-una-cancion-para-mi-tierra",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "",
+      "published_at": "2026-12-18T16:43:12.543410-03:00"
+    },
+    {
+      "id": "malba:/evento/biografia-de-jorge-luis-borges",
+      "cinema": "MALBA Cine",
+      "title": "Biografía de Jorge Luis Borges",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-10-29-114152-001-rvkni3xm7dw53b885ed3g6wqk70dw08aogjdm4utcw.avif",
+      "source_url": "https://malba.org.ar/evento/biografia-de-jorge-luis-borges/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "Domingos a las 18:00",
+      "published_at": "2026-12-18T16:49:09.929237-03:00"
+    },
+    {
+      "id": "malba:/evento/cineclub-nocturna-5",
+      "cinema": "MALBA Cine",
+      "title": "Cineclub Nocturna",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/frankenstein-rx6d0pqg5uld93p8jjsg2jjvvvmvmcr0fl5cya2v4w.jpeg",
+      "source_url": "https://malba.org.ar/evento/cineclub-nocturna-5/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "Sábados a las 24:00",
+      "published_at": "2026-12-18T16:49:09.929237-03:00"
+    },
+    {
+      "id": "malba:/evento/diciembre-negro-cinco-grandes-policiales-en-filmico",
+      "cinema": "MALBA Cine",
+      "title": "Diciembre negro ¡Cinco grandes policiales en fílmico!",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-11-30-113103-001-rx4ca5yf23zvw1ag160vetp4k44rdgagqyyqf2mn1c.avif",
+      "source_url": "https://malba.org.ar/evento/diciembre-negro-cinco-grandes-policiales-en-filmico/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "Durante todo el mes; el sitio no indica funciones concretas.",
+      "published_at": "2026-12-18T16:49:09.929237-03:00"
+    },
+    {
+      "id": "malba:/evento/el-fantasma",
+      "cinema": "MALBA Cine",
+      "title": "El fantasma",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-10-29-114750-002-rvknrfhzz8ni83ospxewoc8amr2f7y8gylfpxx19nk.avif",
+      "source_url": "https://malba.org.ar/evento/el-fantasma/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "Sábados a las 18:00",
+      "published_at": "2026-12-18T16:49:09.929237-03:00"
+    },
+    {
+      "id": "malba:/evento/los-vencedores",
+      "cinema": "MALBA Cine",
+      "title": "Los vencedores",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/Copia-de-LV-MATT-ESCOPETA-rsqdet45adogkx75052twk650l7q99vj0mxa1rx63k.png",
+      "source_url": "https://malba.org.ar/evento/los-vencedores/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "Sábados a las 22:15",
+      "published_at": "2026-12-18T16:49:09.929237-03:00"
+    },
+    {
+      "id": "malba:/evento/ls83",
+      "cinema": "MALBA Cine",
+      "title": "LS83",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-02-09-125844-riwov3kx5td55fohug4j12bm3x0xr1yo3bfpsw8200.webp",
+      "source_url": "https://malba.org.ar/evento/ls83/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "Domingos a las 16:00",
+      "published_at": "2026-12-18T16:49:09.929237-03:00"
+    },
+    {
+      "id": "malba:/evento/perfume",
+      "cinema": "MALBA Cine",
+      "title": "Perfume",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-10-29-125851-007-rvkqukwy4yt5448ioh1q0shjg17yfght8qlpwu8bvk.avif",
+      "source_url": "https://malba.org.ar/evento/perfume/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "Viernes a las 22:00",
+      "published_at": "2026-12-18T16:49:09.929237-03:00"
+    }
+  ]
+}

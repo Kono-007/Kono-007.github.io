@@ -57,3 +57,23 @@ On `windows.html`:
 
 - The Letterboxd section uses an RSS-to-JSON endpoint and may fail if the service is unavailable.
 - External embeds (Spotify/links) require internet access.
+
+## Movie listings and RSS
+
+`movie-folder.html` displays the generated listings from `data/cartelera.json`.
+The RSS 2.0 feed is published at `https://kono-007.github.io/cartelera.xml` and can
+be subscribed to from Vivaldi's feed reader or another RSS-compatible program.
+
+The `Update movie listing` GitHub Actions workflow runs daily at 03:00 UTC
+(midnight in Argentina) and can also be started manually from the Actions tab.
+It reads CentralTicket, Alternativa Teatral, MALBA, and Lumiton, preserves
+future screenings between successful fetches, removes screenings after their
+start time, and keeps movies without published showtimes while they remain
+listed at the source. When MALBA provides only a recurring weekday and time,
+the listing shows that source text without inventing calendar dates. When a
+source has no usable poster, the updater searches Wikimedia Commons and only
+uses images with a free license, showing the attribution and license link.
+The page and RSS feed are ordered by the next showtime; entries without a date
+appear after scheduled screenings.
+The workflow needs permission to write repository contents so it can publish
+the updated JSON and RSS files.

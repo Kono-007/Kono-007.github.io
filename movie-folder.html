@@ -1,58 +1,158 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Movie Folder</title>
-    <style>
-      html,
-      body {
-        margin: 0;
-        width: 100%;
-        height: 100%;
-        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-      }
-
-      body {
-        display: grid;
-        place-items: center;
-        background: linear-gradient(180deg, #74849a 0%, #3f536a 52%, #1e2c3b 100%);
-        color: #f3f7ff;
-      }
-
-      main {
-        width: min(92vw, 540px);
-        padding: 1.3rem;
-        border-radius: 12px;
-        background: rgba(20, 27, 36, 0.64);
-        border: 1px solid rgba(203, 218, 238, 0.25);
-      }
-
-      .row {
-        display: flex;
-        align-items: center;
-        gap: 0.7rem;
-      }
-
-      img {
-        width: 34px;
-        height: 34px;
-      }
-
-      a {
-        color: #c9ddff;
-        font-weight: 600;
-      }
-    </style>
+    <meta name="description" content="Cartelera y próximas funciones de cine en Buenos Aires." />
+    <title>Cartelera de cine</title>
+    <link rel="alternate" type="application/rss+xml" title="Cartelera de cine" href="cartelera.xml" />
+    <link rel="stylesheet" href="movie-folder.css" />
   </head>
   <body>
     <main>
-      <div class="row">
-        <img src="Source/vista_movie.ico" alt="" aria-hidden="true" />
-        <h1>Movie Folder</h1>
-      </div>
-      <p>This is a basic placeholder page for the Movie folder.</p>
-      <p><a href="index.html">Back to index</a></p>
+      <header class="heading">
+        <div class="heading-title">
+          <img src="Source/vista_movie.ico" alt="" aria-hidden="true" />
+          <h1>Cartelera de cine</h1>
+        </div>
+        <a class="feed-link" href="cartelera.xml">Suscribirse al RSS</a>
+      </header>
+      <p id="status" class="status" role="status">Cargando programación…</p>
+      <div id="listings" aria-live="polite"></div>
+      <a class="back-link" href="index.html">Volver al inicio</a>
     </main>
+    <script>
+      const listingsElement = document.getElementById("listings");
+      const statusElement = document.getElementById("status");
+
+      function createElement(tag, className, text) {
+        const element = document.createElement(tag);
+        if (className) {
+          element.className = className;
+        }
+        if (text) {
+          element.textContent = text;
+        }
+        return element;
+      }
+
+      function formatDate(value) {
+        const date = new Date(value);
+        if (Number.isNaN(date.getTime())) {
+          return value;
+        }
+        return new Intl.DateTimeFormat("es-AR", {
+          dateStyle: "full",
+          timeStyle: "short",
+        }).format(date);
+      }
+
+      function renderListings(data) {
+        const movies = Array.isArray(data.movies) ? data.movies.slice() : [];
+        function firstScreening(movie) {
+          const timestamps = (movie.screenings || [])
+            .map(function (screening) {
+              return new Date(screening.start_at).getTime();
+            })
+            .filter(function (timestamp) {
+              return Number.isFinite(timestamp);
+            });
+          return timestamps.length ? Math.min.apply(null, timestamps) : Number.POSITIVE_INFINITY;
+        }
+
+        movies.sort(function (left, right) {
+          const byDate = firstScreening(left) - firstScreening(right);
+          if (byDate !== 0) {
+            return byDate;
+          }
+          const byCinema = String(left.cinema).localeCompare(String(right.cinema), "es");
+          return byCinema || String(left.title).localeCompare(String(right.title), "es");
+        });
+
+        statusElement.textContent = data.updated_at
+          ? "Actualizada: " + formatDate(data.updated_at)
+          : "La cartelera todavía no tiene una actualización automática.";
+
+        if (movies.length === 0) {
+          listingsElement.appendChild(
+            createElement(
+              "p",
+              "empty",
+              "Todavía no hay funciones próximas publicadas. La cartelera se actualizará una vez al día."
+            )
+          );
+          return;
+        }
+
+        const list = createElement("div", "movie-list");
+        movies.forEach(function (movie) {
+          const article = createElement("article", "movie");
+          if (movie.image) {
+            const poster = createElement("img", "poster");
+            poster.src = movie.image;
+            poster.alt = "Afiche de " + movie.title;
+            poster.loading = "lazy";
+            article.appendChild(poster);
+          }
+
+          const info = createElement("div", "movie-info");
+          info.appendChild(createElement("h2", "", movie.title));
+          info.appendChild(createElement("p", "cinema-name", movie.cinema));
+          if (movie.poster_source) {
+            const credit = createElement(
+              "p",
+              "poster-credit",
+              movie.poster_credit || "Afiche de Wikimedia Commons"
+            );
+            const creditLink = createElement("a", "", "Fuente y licencia");
+            creditLink.href = movie.poster_source;
+            creditLink.target = "_blank";
+            creditLink.rel = "noopener noreferrer";
+            credit.appendChild(document.createTextNode(" — "));
+            credit.appendChild(creditLink);
+            info.appendChild(credit);
+          }
+          if (movie.screenings && movie.screenings.length) {
+            const screenings = createElement("ul", "screenings");
+            movie.screenings.forEach(function (screening) {
+              screenings.appendChild(
+                createElement("li", "screening", formatDate(screening.start_at))
+              );
+            });
+            info.appendChild(screenings);
+          } else {
+            info.appendChild(
+              createElement(
+                "p",
+                "schedule-note",
+                movie.schedule_note || "Horarios aún no publicados."
+              )
+            );
+          }
+
+          const source = createElement("a", "", "Ver en el sitio del cine");
+          source.href = movie.source_url;
+          source.target = "_blank";
+          source.rel = "noopener noreferrer";
+          info.appendChild(source);
+          article.appendChild(info);
+          list.appendChild(article);
+        });
+        listingsElement.appendChild(list);
+      }
+
+      fetch("data/cartelera.json", { cache: "no-store" })
+        .then(function (response) {
+          if (!response.ok) {
+            throw new Error("No se pudo leer la cartelera (HTTP " + response.status + ").");
+          }
+          return response.json();
+        })
+        .then(renderListings)
+        .catch(function (error) {
+          statusElement.textContent = "No se pudo cargar la programación.";
+          listingsElement.appendChild(createElement("p", "empty", error.message));
+        });
+    </script>
   </body>
 </html>
