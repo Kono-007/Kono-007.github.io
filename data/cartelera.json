@@ -1,91 +1,6 @@
 {
-  "updated_at": "2026-12-18T20:00:26+00:00",
+  "updated_at": "2026-12-19T08:50:18+00:00",
   "movies": [
-    {
-      "id": "lumiton:/evento/los-vencedores",
-      "cinema": "Lumiton - Cine York",
-      "title": "LOS VENCEDORES",
-      "image": "https://lumiton.ar/wp-content/uploads/2026/11/Los-vencedores-e1795027539764-450x250.jpg",
-      "source_url": "https://lumiton.ar/evento/los-vencedores/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [
-        {
-          "start_at": "2026-12-18T18:00:00-03:00",
-          "label": "2026-12-18 18:00",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
-        }
-      ],
-      "schedule_note": ""
-    },
-    {
-      "id": "malba:/evento/annemarie",
-      "cinema": "MALBA Cine",
-      "title": "Annemarie",
-      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-09-28-173000-007-ru342lyph1my4efxerqvidvsrv5u31o2g83sloe4v4.avif",
-      "source_url": "https://malba.org.ar/evento/annemarie/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [
-        {
-          "start_at": "2026-12-18T19:00:00-03:00",
-          "label": "Viernes 11 y 18 de diciembre a las 19:00",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
-        }
-      ],
-      "schedule_note": ""
-    },
-    {
-      "id": "lumiton:/evento/leo-16",
-      "cinema": "Lumiton - Cine York",
-      "title": "LEO 16",
-      "image": "https://lumiton.ar/wp-content/uploads/2026/11/Leo-16-e1795027995647-450x250.jpg",
-      "source_url": "https://lumiton.ar/evento/leo-16/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [
-        {
-          "start_at": "2026-12-18T20:30:00-03:00",
-          "label": "2026-12-18 20:30",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
-        }
-      ],
-      "schedule_note": ""
-    },
-    {
-      "id": "lumiton:/evento/modelo-73",
-      "cinema": "Lumiton - Cine York",
-      "title": "MODELO 73",
-      "image": "https://lumiton.ar/wp-content/uploads/2026/11/1_USARESTA_Copia-de-Modelo.73_foto1-Rodrigo-Moscoso-e1795028173131-450x250.jpg",
-      "source_url": "https://lumiton.ar/evento/modelo-73/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [
-        {
-          "start_at": "2026-12-18T20:30:00-03:00",
-          "label": "2026-12-18 20:30",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
-        }
-      ],
-      "schedule_note": ""
-    },
-    {
-      "id": "malba:/evento/machado",
-      "cinema": "MALBA Cine",
-      "title": "Machado",
-      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/machado-img-ru663lupbnxywkvfyxlqqub2hjwulujv1c84mjdsf4.jpg",
-      "source_url": "https://malba.org.ar/evento/machado/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [
-        {
-          "start_at": "2026-12-18T20:30:00-03:00",
-          "label": "Viernes 11 y 18 de diciembre a las 20:30",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
-        }
-      ],
-      "schedule_note": ""
-    },
     {
       "id": "lumiton:/evento/pin-de-fartie",
       "cinema": "Lumiton - Cine York",
@@ -98,7 +13,7 @@
         {
           "start_at": "2026-12-19T18:00:00-03:00",
           "label": "2026-12-19 18:00",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
+          "published_at": "2026-12-19T05:50:18.318704-03:00"
         }
       ],
       "schedule_note": ""
@@ -115,12 +30,12 @@
         {
           "start_at": "2026-12-19T20:00:00-03:00",
           "label": "Sábados 12, 19 y 26 de diciembre a las 20:00",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
+          "published_at": "2026-12-19T05:50:18.318704-03:00"
         },
         {
           "start_at": "2026-12-26T20:00:00-03:00",
           "label": "Sábados 12, 19 y 26 de diciembre a las 20:00",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
+          "published_at": "2026-12-19T05:50:18.318704-03:00"
         }
       ],
       "schedule_note": ""
@@ -137,7 +52,7 @@
         {
           "start_at": "2026-12-19T20:30:00-03:00",
           "label": "2026-12-19 20:30",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
+          "published_at": "2026-12-19T05:50:18.318704-03:00"
         }
       ],
       "schedule_note": ""
@@ -154,7 +69,7 @@
         {
           "start_at": "2026-12-20T16:30:00-03:00",
           "label": "2026-12-20 16:30",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
+          "published_at": "2026-12-19T05:50:18.318704-03:00"
         }
       ],
       "schedule_note": ""
@@ -171,7 +86,7 @@
         {
           "start_at": "2026-12-20T18:00:00-03:00",
           "label": "2026-12-20 18:00",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
+          "published_at": "2026-12-19T05:50:18.318704-03:00"
         }
       ],
       "schedule_note": ""
@@ -188,7 +103,7 @@
         {
           "start_at": "2026-12-20T18:30:00-03:00",
           "label": "2026-12-20 18:30",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
+          "published_at": "2026-12-19T05:50:18.318704-03:00"
         }
       ],
       "schedule_note": ""
@@ -205,7 +120,7 @@
         {
           "start_at": "2026-12-20T20:00:00-03:00",
           "label": "2026-12-20 20:00",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
+          "published_at": "2026-12-19T05:50:18.318704-03:00"
         }
       ],
       "schedule_note": ""
@@ -222,7 +137,7 @@
         {
           "start_at": "2026-12-23T20:00:00-03:00",
           "label": "Mié 23 dic · 20:00",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
+          "published_at": "2026-12-19T05:50:18.318704-03:00"
         }
       ],
       "schedule_note": ""
@@ -239,7 +154,7 @@
         {
           "start_at": "2027-03-05T20:00:00-03:00",
           "label": "Viernes 5 de marzo de 2027 a las 20:00",
-          "published_at": "2026-12-18T17:00:26.899045-03:00"
+          "published_at": "2026-12-19T05:50:18.318704-03:00"
         }
       ],
       "schedule_note": ""
@@ -374,18 +289,6 @@
       "poster_credit": "",
       "screenings": [],
       "schedule_note": "Domingos a las 16:00",
-      "published_at": "2026-12-18T16:49:09.929237-03:00"
-    },
-    {
-      "id": "malba:/evento/perfume",
-      "cinema": "MALBA Cine",
-      "title": "Perfume",
-      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-10-29-125851-007-rvkqukwy4yt5448ioh1q0shjg17yfght8qlpwu8bvk.avif",
-      "source_url": "https://malba.org.ar/evento/perfume/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [],
-      "schedule_note": "Viernes a las 22:00",
       "published_at": "2026-12-18T16:49:09.929237-03:00"
     }
   ]
