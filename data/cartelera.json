@@ -1,62 +1,6 @@
 {
-  "updated_at": "2026-12-19T08:50:18+00:00",
+  "updated_at": "2026-12-20T08:56:27+00:00",
   "movies": [
-    {
-      "id": "lumiton:/evento/pin-de-fartie",
-      "cinema": "Lumiton - Cine York",
-      "title": "PIN DE FARTIE",
-      "image": "https://lumiton.ar/wp-content/uploads/2026/11/1_USARESTA_Copia-de-Still-Photo-1-PIN-DE-FARTIE-Fernanda-Gimenez-Serur-scaled-e1795028355190-450x250.jpg",
-      "source_url": "https://lumiton.ar/evento/pin-de-fartie/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [
-        {
-          "start_at": "2026-12-19T18:00:00-03:00",
-          "label": "2026-12-19 18:00",
-          "published_at": "2026-12-19T05:50:18.318704-03:00"
-        }
-      ],
-      "schedule_note": ""
-    },
-    {
-      "id": "malba:/evento/el-tren-fluvial",
-      "cinema": "MALBA Cine",
-      "title": "El tren fluvial",
-      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-10-01-142520-002-ru840ukxu7uwymfs1iwuo4hcyaqt94tvgj6t451j4w.avif",
-      "source_url": "https://malba.org.ar/evento/el-tren-fluvial/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [
-        {
-          "start_at": "2026-12-19T20:00:00-03:00",
-          "label": "Sábados 12, 19 y 26 de diciembre a las 20:00",
-          "published_at": "2026-12-19T05:50:18.318704-03:00"
-        },
-        {
-          "start_at": "2026-12-26T20:00:00-03:00",
-          "label": "Sábados 12, 19 y 26 de diciembre a las 20:00",
-          "published_at": "2026-12-19T05:50:18.318704-03:00"
-        }
-      ],
-      "schedule_note": ""
-    },
-    {
-      "id": "lumiton:/evento/el-tren-fluvial",
-      "cinema": "Lumiton - Cine York",
-      "title": "EL TREN FLUVIAL",
-      "image": "https://lumiton.ar/wp-content/uploads/2026/11/Copia-de-Eltrenfluvial_Foto-2-Dante-Calissano-e1795028618736-450x250.jpg",
-      "source_url": "https://lumiton.ar/evento/el-tren-fluvial/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [
-        {
-          "start_at": "2026-12-19T20:30:00-03:00",
-          "label": "2026-12-19 20:30",
-          "published_at": "2026-12-19T05:50:18.318704-03:00"
-        }
-      ],
-      "schedule_note": ""
-    },
     {
       "id": "lumiton:/evento/toy-story-5",
       "cinema": "Lumiton - Centro Cultural Munro",
@@ -69,7 +13,7 @@
         {
           "start_at": "2026-12-20T16:30:00-03:00",
           "label": "2026-12-20 16:30",
-          "published_at": "2026-12-19T05:50:18.318704-03:00"
+          "published_at": "2026-12-20T05:56:27.299955-03:00"
         }
       ],
       "schedule_note": ""
@@ -86,7 +30,7 @@
         {
           "start_at": "2026-12-20T18:00:00-03:00",
           "label": "2026-12-20 18:00",
-          "published_at": "2026-12-19T05:50:18.318704-03:00"
+          "published_at": "2026-12-20T05:56:27.299955-03:00"
         }
       ],
       "schedule_note": ""
@@ -103,7 +47,7 @@
         {
           "start_at": "2026-12-20T18:30:00-03:00",
           "label": "2026-12-20 18:30",
-          "published_at": "2026-12-19T05:50:18.318704-03:00"
+          "published_at": "2026-12-20T05:56:27.299955-03:00"
         }
       ],
       "schedule_note": ""
@@ -120,7 +64,7 @@
         {
           "start_at": "2026-12-20T20:00:00-03:00",
           "label": "2026-12-20 20:00",
-          "published_at": "2026-12-19T05:50:18.318704-03:00"
+          "published_at": "2026-12-20T05:56:27.299955-03:00"
         }
       ],
       "schedule_note": ""
@@ -137,7 +81,24 @@
         {
           "start_at": "2026-12-23T20:00:00-03:00",
           "label": "Mié 23 dic · 20:00",
-          "published_at": "2026-12-19T05:50:18.318704-03:00"
+          "published_at": "2026-12-20T05:56:27.299955-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "malba:/evento/el-tren-fluvial",
+      "cinema": "MALBA Cine",
+      "title": "El tren fluvial",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-10-01-142520-002-ru840ukxu7uwymfs1iwuo4hcyaqt94tvgj6t451j4w.avif",
+      "source_url": "https://malba.org.ar/evento/el-tren-fluvial/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2026-12-26T20:00:00-03:00",
+          "label": "Sábados 12, 19 y 26 de diciembre a las 20:00",
+          "published_at": "2026-12-20T05:56:27.299955-03:00"
         }
       ],
       "schedule_note": ""
@@ -154,7 +115,7 @@
         {
           "start_at": "2027-03-05T20:00:00-03:00",
           "label": "Viernes 5 de marzo de 2027 a las 20:00",
-          "published_at": "2026-12-19T05:50:18.318704-03:00"
+          "published_at": "2026-12-20T05:56:27.299955-03:00"
         }
       ],
       "schedule_note": ""
@@ -241,18 +202,6 @@
       "poster_credit": "",
       "screenings": [],
       "schedule_note": "Sábados a las 24:00",
-      "published_at": "2026-12-18T16:49:09.929237-03:00"
-    },
-    {
-      "id": "malba:/evento/diciembre-negro-cinco-grandes-policiales-en-filmico",
-      "cinema": "MALBA Cine",
-      "title": "Diciembre negro ¡Cinco grandes policiales en fílmico!",
-      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-11-30-113103-001-rx4ca5yf23zvw1ag160vetp4k44rdgagqyyqf2mn1c.avif",
-      "source_url": "https://malba.org.ar/evento/diciembre-negro-cinco-grandes-policiales-en-filmico/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [],
-      "schedule_note": "Durante todo el mes; el sitio no indica funciones concretas.",
       "published_at": "2026-12-18T16:49:09.929237-03:00"
     },
     {
