@@ -1,74 +1,6 @@
 {
-  "updated_at": "2026-12-20T08:56:27+00:00",
+  "updated_at": "2026-12-21T09:58:49+00:00",
   "movies": [
-    {
-      "id": "lumiton:/evento/toy-story-5",
-      "cinema": "Lumiton - Centro Cultural Munro",
-      "title": "TOY STORY 5",
-      "image": "https://lumiton.ar/wp-content/uploads/2026/11/Toy-Story-5-450x250.jpg",
-      "source_url": "https://lumiton.ar/evento/toy-story-5/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [
-        {
-          "start_at": "2026-12-20T16:30:00-03:00",
-          "label": "2026-12-20 16:30",
-          "published_at": "2026-12-20T05:56:27.299955-03:00"
-        }
-      ],
-      "schedule_note": ""
-    },
-    {
-      "id": "lumiton:/evento/cuando-harry-conocio-a-sally-2",
-      "cinema": "Lumiton - Cine York",
-      "title": "CUANDO HARRY CONOCIÓ A SALLY",
-      "image": "https://lumiton.ar/wp-content/uploads/2026/11/Cuando-Harry-conicio-a-Sally-scaled-e1794844437150-450x250.jpg",
-      "source_url": "https://lumiton.ar/evento/cuando-harry-conocio-a-sally-2/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [
-        {
-          "start_at": "2026-12-20T18:00:00-03:00",
-          "label": "2026-12-20 18:00",
-          "published_at": "2026-12-20T05:56:27.299955-03:00"
-        }
-      ],
-      "schedule_note": ""
-    },
-    {
-      "id": "lumiton:/evento/godzilla-minus-zero",
-      "cinema": "Lumiton - Centro Cultural Munro",
-      "title": "GODZILLA MINUS ZERO",
-      "image": "https://lumiton.ar/wp-content/uploads/2026/11/Portada_Apocalipsis-scaled-e1794853323559-450x250.jpg",
-      "source_url": "https://lumiton.ar/evento/godzilla-minus-zero/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [
-        {
-          "start_at": "2026-12-20T18:30:00-03:00",
-          "label": "2026-12-20 18:30",
-          "published_at": "2026-12-20T05:56:27.299955-03:00"
-        }
-      ],
-      "schedule_note": ""
-    },
-    {
-      "id": "lumiton:/evento/la-sombra",
-      "cinema": "Lumiton - Cine York",
-      "title": "LA SOMBRA",
-      "image": "https://lumiton.ar/wp-content/uploads/2026/11/Copia-de-la-sombra-still-3-Javier-Olivera-e1796046294313-450x250.jpg",
-      "source_url": "https://lumiton.ar/evento/la-sombra/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [
-        {
-          "start_at": "2026-12-20T20:00:00-03:00",
-          "label": "2026-12-20 20:00",
-          "published_at": "2026-12-20T05:56:27.299955-03:00"
-        }
-      ],
-      "schedule_note": ""
-    },
     {
       "id": "centralticket:11504",
       "cinema": "C.C Cinema paradiso",
@@ -81,7 +13,7 @@
         {
           "start_at": "2026-12-23T20:00:00-03:00",
           "label": "Mié 23 dic · 20:00",
-          "published_at": "2026-12-20T05:56:27.299955-03:00"
+          "published_at": "2026-12-21T06:58:49.464595-03:00"
         }
       ],
       "schedule_note": ""
@@ -98,7 +30,7 @@
         {
           "start_at": "2026-12-26T20:00:00-03:00",
           "label": "Sábados 12, 19 y 26 de diciembre a las 20:00",
-          "published_at": "2026-12-20T05:56:27.299955-03:00"
+          "published_at": "2026-12-21T06:58:49.464595-03:00"
         }
       ],
       "schedule_note": ""
@@ -115,7 +47,7 @@
         {
           "start_at": "2027-03-05T20:00:00-03:00",
           "label": "Viernes 5 de marzo de 2027 a las 20:00",
-          "published_at": "2026-12-20T05:56:27.299955-03:00"
+          "published_at": "2026-12-21T06:58:49.464595-03:00"
         }
       ],
       "schedule_note": ""
