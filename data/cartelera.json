@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:46:14+00:00",
+  "updated_at": "2026-12-23T09:28:22+00:00",
   "movies": [
     {
       "id": "centralticket:11504",
@@ -13,7 +13,7 @@
         {
           "start_at": "2026-12-23T20:00:00-03:00",
           "label": "Mié 23 dic · 20:00",
-          "published_at": "2026-12-22T06:46:14.250895-03:00"
+          "published_at": "2026-12-23T06:28:22.067278-03:00"
         }
       ],
       "schedule_note": ""
@@ -30,7 +30,7 @@
         {
           "start_at": "2026-12-26T20:00:00-03:00",
           "label": "Sábados 12, 19 y 26 de diciembre a las 20:00",
-          "published_at": "2026-12-22T06:46:14.250895-03:00"
+          "published_at": "2026-12-23T06:28:22.067278-03:00"
         }
       ],
       "schedule_note": ""
@@ -47,7 +47,7 @@
         {
           "start_at": "2027-03-05T20:00:00-03:00",
           "label": "Viernes 5 de marzo de 2027 a las 20:00",
-          "published_at": "2026-12-22T06:46:14.250895-03:00"
+          "published_at": "2026-12-23T06:28:22.067278-03:00"
         }
       ],
       "schedule_note": ""
