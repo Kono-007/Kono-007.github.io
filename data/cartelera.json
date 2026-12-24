@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-23T09:28:22+00:00",
+  "updated_at": "2026-12-24T09:44:18+00:00",
   "movies": [
-    {
-      "id": "centralticket:11504",
-      "cinema": "C.C Cinema paradiso",
-      "title": "Cineclub Farus - Doble Función",
-      "image": "https://us-east-1.linodeobjects.com/centralticket/event-11504-upload-1796165070030-9d83b6cf.jpeg",
-      "source_url": "https://centralticket.net/event/11504",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [
-        {
-          "start_at": "2026-12-23T20:00:00-03:00",
-          "label": "Mié 23 dic · 20:00",
-          "published_at": "2026-12-23T06:28:22.067278-03:00"
-        }
-      ],
-      "schedule_note": ""
-    },
     {
       "id": "malba:/evento/el-tren-fluvial",
       "cinema": "MALBA Cine",
@@ -30,7 +13,7 @@
         {
           "start_at": "2026-12-26T20:00:00-03:00",
           "label": "Sábados 12, 19 y 26 de diciembre a las 20:00",
-          "published_at": "2026-12-23T06:28:22.067278-03:00"
+          "published_at": "2026-12-24T06:44:18.984937-03:00"
         }
       ],
       "schedule_note": ""
@@ -47,7 +30,7 @@
         {
           "start_at": "2027-03-05T20:00:00-03:00",
           "label": "Viernes 5 de marzo de 2027 a las 20:00",
-          "published_at": "2026-12-23T06:28:22.067278-03:00"
+          "published_at": "2026-12-24T06:44:18.984937-03:00"
         }
       ],
       "schedule_note": ""
