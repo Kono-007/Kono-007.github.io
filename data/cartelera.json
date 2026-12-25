@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:44:18+00:00",
+  "updated_at": "2026-12-25T09:46:48+00:00",
   "movies": [
     {
       "id": "malba:/evento/el-tren-fluvial",
@@ -13,7 +13,7 @@
         {
           "start_at": "2026-12-26T20:00:00-03:00",
           "label": "Sábados 12, 19 y 26 de diciembre a las 20:00",
-          "published_at": "2026-12-24T06:44:18.984937-03:00"
+          "published_at": "2026-12-25T06:46:48.435655-03:00"
         }
       ],
       "schedule_note": ""
@@ -30,7 +30,7 @@
         {
           "start_at": "2027-03-05T20:00:00-03:00",
           "label": "Viernes 5 de marzo de 2027 a las 20:00",
-          "published_at": "2026-12-24T06:44:18.984937-03:00"
+          "published_at": "2026-12-25T06:46:48.435655-03:00"
         }
       ],
       "schedule_note": ""
