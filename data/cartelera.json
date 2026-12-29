@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-28T10:43:39+00:00",
+  "updated_at": "2026-12-29T10:20:33+00:00",
   "movies": [
+    {
+      "id": "centralticket:11741",
+      "cinema": "C.C Cinema paradiso",
+      "title": "Cine Club Farus - El Señor de los Anillos",
+      "image": "https://us-east-1.linodeobjects.com/centralticket/event-11741-upload-1798508476490-7420065c-c500.jpeg",
+      "source_url": "https://centralticket.net/event/cineclubfaruslordoftherings",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2027-01-02T17:00:00-03:00",
+          "label": "Sáb 2 ene · 17:00",
+          "published_at": "2026-12-29T07:20:33.413947-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "centralticket:11742",
+      "cinema": "C.C Cinema paradiso",
+      "title": "Cine Club Farus - Cico Clint Eastwood",
+      "image": "https://us-east-1.linodeobjects.com/centralticket/event-11742-upload-1798508543418-7707266f-c500.jpeg",
+      "source_url": "https://centralticket.net/event/cineclubfarusclinteastwood",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2027-01-03T18:00:00-03:00",
+          "label": "Dom 3 ene · 18:00",
+          "published_at": "2026-12-29T07:20:33.413947-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
     {
       "id": "malba:/evento/frida-naturaleza-viva",
       "cinema": "MALBA Cine",
@@ -13,7 +47,7 @@
         {
           "start_at": "2027-03-05T20:00:00-03:00",
           "label": "Viernes 5 de marzo de 2027 a las 20:00",
-          "published_at": "2026-12-28T07:43:39.137738-03:00"
+          "published_at": "2026-12-29T07:20:33.413947-03:00"
         }
       ],
       "schedule_note": ""
@@ -77,18 +111,6 @@
       "screenings": [],
       "schedule_note": "",
       "published_at": "2026-12-18T16:43:12.543410-03:00"
-    },
-    {
-      "id": "malba:/evento/biografia-de-jorge-luis-borges",
-      "cinema": "MALBA Cine",
-      "title": "Biografía de Jorge Luis Borges",
-      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-10-29-114152-001-rvkni3xm7dw53b885ed3g6wqk70dw08aogjdm4utcw.avif",
-      "source_url": "https://malba.org.ar/evento/biografia-de-jorge-luis-borges/",
-      "poster_source": "",
-      "poster_credit": "",
-      "screenings": [],
-      "schedule_note": "Domingos a las 18:00",
-      "published_at": "2026-12-18T16:49:09.929237-03:00"
     }
   ]
 }
