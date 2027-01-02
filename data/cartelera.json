@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:33:42+00:00",
+  "updated_at": "2027-01-02T09:50:04+00:00",
   "movies": [
     {
       "id": "centralticket:11741",
@@ -13,7 +13,34 @@
         {
           "start_at": "2027-01-02T17:00:00-03:00",
           "label": "Sáb 2 ene · 17:00",
-          "published_at": "2027-01-01T07:33:42.590530-03:00"
+          "published_at": "2027-01-02T06:50:04.571710-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "malba:/evento/federico-luis",
+      "cinema": "MALBA Cine",
+      "title": "Federico Luis",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/6-Para-Los-Contrincantes-copia-scaled-ryknabjb6mvcch7ntgxht7xb8ey06jkf36q94egen4.jpg",
+      "source_url": "https://malba.org.ar/evento/federico-luis/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2027-01-02T20:00:00-03:00",
+          "label": "Sábados 2, 9 y 30 de enero a las 20:00",
+          "published_at": "2027-01-02T06:50:04.571710-03:00"
+        },
+        {
+          "start_at": "2027-01-09T20:00:00-03:00",
+          "label": "Sábados 2, 9 y 30 de enero a las 20:00",
+          "published_at": "2027-01-02T06:50:04.571710-03:00"
+        },
+        {
+          "start_at": "2027-01-30T20:00:00-03:00",
+          "label": "Sábados 2, 9 y 30 de enero a las 20:00",
+          "published_at": "2027-01-02T06:50:04.571710-03:00"
         }
       ],
       "schedule_note": ""
@@ -30,7 +57,58 @@
         {
           "start_at": "2027-01-03T18:00:00-03:00",
           "label": "Dom 3 ene · 18:00",
-          "published_at": "2027-01-01T07:33:42.590530-03:00"
+          "published_at": "2027-01-02T06:50:04.571710-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "malba:/evento/machado",
+      "cinema": "MALBA Cine",
+      "title": "Machado",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/machado-img-ru663lupbnxywkvfyxlqqub2hjwulujv1c84mjdsf4.jpg",
+      "source_url": "https://malba.org.ar/evento/machado/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2027-01-07T21:00:00-03:00",
+          "label": "Jueves 7 de enero a las 21:00",
+          "published_at": "2027-01-02T06:50:04.571710-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "malba:/evento/frida",
+      "cinema": "MALBA Cine",
+      "title": "Frida",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-09-28-132603-002-ru2thwdzdqh1q5g1hpfp3yfr4lmvgd9vrvsy22vj1c.avif",
+      "source_url": "https://malba.org.ar/evento/frida/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2027-01-08T20:00:00-03:00",
+          "label": "Viernes 8 de enero a las 20:00",
+          "published_at": "2027-01-02T06:50:04.571710-03:00"
+        }
+      ],
+      "schedule_note": ""
+    },
+    {
+      "id": "malba:/evento/annemarie",
+      "cinema": "MALBA Cine",
+      "title": "Annemarie",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-09-28-173000-007-ru342lyph1my4efxerqvidvsrv5u31o2g83sloe4v4.avif",
+      "source_url": "https://malba.org.ar/evento/annemarie/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [
+        {
+          "start_at": "2027-01-29T19:00:00-03:00",
+          "label": "viernes 29 de enero a las 19:00",
+          "published_at": "2027-01-02T06:50:04.571710-03:00"
         }
       ],
       "schedule_note": ""
@@ -47,7 +125,7 @@
         {
           "start_at": "2027-03-05T20:00:00-03:00",
           "label": "Viernes 5 de marzo de 2027 a las 20:00",
-          "published_at": "2027-01-01T07:33:42.590530-03:00"
+          "published_at": "2027-01-02T06:50:04.571710-03:00"
         }
       ],
       "schedule_note": ""
@@ -111,6 +189,54 @@
       "screenings": [],
       "schedule_note": "",
       "published_at": "2026-12-18T16:43:12.543410-03:00"
+    },
+    {
+      "id": "malba:/evento/biografia-de-jorge-luis-borges",
+      "cinema": "MALBA Cine",
+      "title": "Biografía de Jorge Luis Borges",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-10-29-114152-001-rvkni3xm7dw53b885ed3g6wqk70dw08aogjdm4utcw.avif",
+      "source_url": "https://malba.org.ar/evento/biografia-de-jorge-luis-borges/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "Domingos a las 18:00",
+      "published_at": "2027-01-02T06:50:04.571710-03:00"
+    },
+    {
+      "id": "malba:/evento/el-fantasma",
+      "cinema": "MALBA Cine",
+      "title": "El fantasma",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/2026-10-29-114750-002-rvknrfhzz8ni83ospxewoc8amr2f7y8gylfpxx19nk.avif",
+      "source_url": "https://malba.org.ar/evento/el-fantasma/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "Sábados a las 18:00",
+      "published_at": "2027-01-02T06:50:04.571710-03:00"
+    },
+    {
+      "id": "malba:/evento/michael-caine-x3",
+      "cinema": "MALBA Cine",
+      "title": "Michael Caine x3",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/31b85b396cb42b70b78cf3ab4054ba80-ryknyoiqb27v8ntski0exkmdgwvgo59zfre9vkc3ds.jpg",
+      "source_url": "https://malba.org.ar/evento/michael-caine-x3/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "",
+      "published_at": "2027-01-02T06:50:04.571710-03:00"
+    },
+    {
+      "id": "malba:/evento/mas-alla-del-olvido-lo-que-revela-lo-que-rebela",
+      "cinema": "MALBA Cine",
+      "title": "Más allá del olvido: lo que revela, lo que rebela",
+      "image": "https://malba.org.ar/wp-content/uploads/elementor/thumbs/still26-scaled-rykrpxipovd5srdasynvpfy2ku8s8a7kp6pfsvss2o.jpg",
+      "source_url": "https://malba.org.ar/evento/mas-alla-del-olvido-lo-que-revela-lo-que-rebela/",
+      "poster_source": "",
+      "poster_credit": "",
+      "screenings": [],
+      "schedule_note": "",
+      "published_at": "2027-01-02T06:50:04.571710-03:00"
     }
   ]
 }
